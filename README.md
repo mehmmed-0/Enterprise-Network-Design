@@ -20,3 +20,6 @@ Designed and configured a multi-site enterprise network using Cisco Packet Trace
 
 ## Project Objective
 To design and implement a reliable multi-site network infrastructure while applying practical networking concepts, routing protocols, switching technologies, and network services.
+## Network Topology
+
+![Enterprise Network Topology](Enterprise-Network-Topology.png)
